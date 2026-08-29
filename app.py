@@ -3,9 +3,6 @@ from flask import Flask, request, render_template_string, session, redirect, url
 from google import genai
 
 # 1. INITIALIZATION
-os.environ["GEMINI_API_KEY"] = "AIzaSyDO5mU-dRyNHqXvOy5Wjmj-eEtdEE081ec"
-client = genai.Client()
-
 app = Flask(__name__)
 app.secret_key = "quickcare_hackathon_2026"
 
